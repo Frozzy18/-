@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Запись на бесплатный урок — Языковой портал</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+  .form{
+    max-width:560px;
+    margin:0 auto;
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    padding:40px;
+  }
+  .form__group{
+    margin-bottom:18px;
+    display:flex;
+    flex-direction:column;
+  }
+  .form__group label{
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  .form__group input,
+  .form__group select{
+    padding:13px 15px;
+    border:1px solid #d1d5db;
+    border-radius:11px;
+    font-size:1rem;
+    outline:none;
+    transition:var(--transition);
+    font-family:inherit;
+  }
+  .form__group input:focus,
+  .form__group select:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 0 4px rgba(255,90,54,.12);
+  }
+  .form__group input.invalid,
+  .form__group select.invalid{
+    border-color:var(--error);
+    box-shadow:0 0 0 4px rgba(229,57,53,.12);
+  }
+  .form__error{
+    color:var(--error);
+    font-size:.85rem;
+    margin-top:4px;
+    min-height:1em;
+  }
+  .form__group--checkbox{margin-top:8px;}
+  .checkbox{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    font-weight:400;
+    cursor:pointer;
+  }
+  .checkbox input{
+    width:18px;
+    height:18px;
+    margin-top:3px;
+    accent-color:var(--primary);
+  }
+  .form button[type="submit"]{
+    width:100%;
+    margin-top:8px;
+  }
+  .form__success{
+    margin-top:18px;
+    padding:14px 18px;
+    border-radius:12px;
+    background:#e8f7ee;
+    color:#1b7a3e;
+    font-weight:600;
+    text-align:center;
+  }
+  .form__success--error{
+    background:#fdecec;
+    color:var(--error);
+  }
+  @media (max-width:600px){
+    .form{padding:24px;}
+  }
+</style>
+</head>
+<body>
+
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">Языковой <span>портал</span></a>
+    <button class="burger" id="burger">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Главная</a>
+      <a href="courses.html">Курсы</a>
+      <a href="signup.html" class="active">Запись</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <h1 class="text-center reveal">Запись на бесплатный урок</h1>
+    <p class="muted text-center reveal" style="margin-bottom:40px; font-size:1.1rem">
+      Заполните форму — мы свяжемся с вами и подберём удобное время.
+    </p>
+
+    <form id="signupForm" class="form reveal" novalidate>
+      
+      <div class="form__group">
+        <label for="fullName">ФИО *</label>
+        <input type="text" id="fullName" name="fullName"
+               placeholder="Иванов Иван Иванович" autocomplete="name">
+        <span class="form__error" id="err-fullName"></span>
+      </div>
+
+      
+      <div class="form__group">
+        <label for="phone">Телефон *</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="+7(999) 123 45 67" autocomplete="tel">
+        <span class="form__error" id="err-phone"></span>
+      </div>
+
+     
+      <div class="form__group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email"
+               placeholder="you@example.com" autocomplete="email">
+        <span class="form__error" id="err-email"></span>
+      </div>
+
+      
+      <div class="form__group">
+        <label for="course">Курс *</label>
+        <select id="course" name="course">
+          <option value="">— Выберите курс —</option>
+          <option value="1">Английский для начинающих</option>
+          <option value="2">Английский разговорный</option>
+          <option value="3">Немецкий A1</option>
+          <option value="4">Французский A2</option>
+          <option value="5">Испанский интенсив</option>
+        </select>
+        <span class="form__error" id="err-course"></span>
+      </div>
+
+
+      <div class="form__group form__group--checkbox">
+        <label class="checkbox">
+          <input type="checkbox" id="consent" name="consent">
+          <span>Согласен на обработку персональных данных *</span>
+        </label>
+        <span class="form__error" id="err-consent"></span>
+      </div>
+
+      <button type="submit" class="btn btn--primary">Записаться</button>
+      <div class="form__success" id="formSuccess" hidden></div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <h4>Языковой портал</h4>
+        <p>Школа иностранных языков</p>
+        <p>Учитесь с удовольствием и результатом.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>г. Москва, ул. Примерная, 10</p>
+        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p><a href="mailto:info@languageportal.ru">info@languageportal.ru</a></p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <p><a href="index.html">Главная</a></p>
+        <p><a href="courses.html">Курсы</a></p>
+        <p><a href="signup.html">Запись на урок</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2025 Языковой портал. Все права защищены.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

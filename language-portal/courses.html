@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Курсы — Языковой портал</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">Языковой <span>портал</span></a>
+    <button class="burger" id="burger">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Главная</a>
+      <a href="courses.html" class="active">Курсы</a>
+      <a href="signup.html">Запись</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:40px">
+  <div class="container">
+    <h1 class="reveal">Наши курсы</h1>
+    <p class="muted reveal" style="font-size:1.1rem">Выберите подходящий курс и рассчитайте примерную стоимость.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="courses">
+      <div class="course reveal">
+        <div class="course__img">🇬🇧</div>
+        <div class="course__body">
+          <h3>Английский для начинающих</h3>
+          <div class="course__price">от 12 000 ₽</div>
+          <p>Базовый курс для тех, кто начинает с нуля. Алфавит, грамматика, первые диалоги.</p>
+          <a href="signup.html" class="course__btn">Записаться</a>
+        </div>
+      </div>
+      <div class="course reveal">
+        <div class="course__img">💬</div>
+        <div class="course__body">
+          <h3>Английский разговорный</h3>
+          <div class="course__price">от 18 000 ₽</div>
+          <p>Практика разговорной речи с носителем. Преодолейте языковой барьер.</p>
+          <a href="signup.html" class="course__btn">Записаться</a>
+        </div>
+      </div>
+      <div class="course reveal">
+        <div class="course__img">🇩🇪</div>
+        <div class="course__body">
+          <h3>Немецкий A1</h3>
+          <div class="course__price">от 14 000 ₽</div>
+          <p>С нуля до уровня A1. Подходит для путешествий и начала карьеры.</p>
+          <a href="signup.html" class="course__btn">Записаться</a>
+        </div>
+      </div>
+      <div class="course reveal">
+        <div class="course__img">🇫🇷</div>
+        <div class="course__body">
+          <h3>Французский A2</h3>
+          <div class="course__price">от 16 000 ₽</div>
+          <p>Продолжение изучения языка. Развитие навыков речи и письма.</p>
+          <a href="signup.html" class="course__btn">Записаться</a>
+        </div>
+      </div>
+      <div class="course reveal">
+        <div class="course__img">🇪🇸</div>
+        <div class="course__body">
+          <h3>Испанский интенсив</h3>
+          <div class="course__price">от 20 000 ₽</div>
+          <p>Ускоренный курс для путешествий и делового общения.</p>
+          <a href="signup.html" class="course__btn">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--light">
+  <div class="container">
+    <h2 class="text-center reveal">Рассчитайте стоимость курса</h2>
+    <div class="calc reveal">
+      <div>
+        <label for="calcDuration">Продолжительность занятия</label>
+        <select id="calcDuration">
+          <option value="45">45 минут</option>
+          <option value="60" selected>60 минут</option>
+          <option value="90">90 минут</option>
+        </select>
+      </div>
+      <div>
+        <label for="calcCount">Количество занятий</label>
+        <input type="number" id="calcCount" min="1" max="100" value="10">
+      </div>
+      <div>
+        <label>Тариф</label>
+        <div class="tariffs">
+          <label class="radio">
+            <input type="radio" name="tariff" value="1.0" checked>
+            <span><b>Выгодный</b><br><small>Дешевле, но без отмен и переносов</small></span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="tariff" value="1.3">
+            <span><b>Комфортный</b><br><small>Дороже, но можно отменять уроки</small></span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="tariff" value="1.6">
+            <span><b>Усиленный</b><br><small>Избранные преподаватели и сопровождение методиста</small></span>
+          </label>
+        </div>
+      </div>
+      <div class="calc__result">Примерная стоимость: <span id="calcTotal">0</span> ₽</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <h4>Языковой портал</h4>
+        <p>Школа иностранных языков</p>
+        <p>Учитесь с удовольствием и результатом.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>г. Москва, ул. Примерная, 10</p>
+        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p><a href="mailto:info@languageportal.ru">info@languageportal.ru</a></p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <p><a href="index.html">Главная</a></p>
+        <p><a href="courses.html">Курсы</a></p>
+        <p><a href="signup.html">Запись на урок</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2025 Языковой портал. Все права защищены.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/calculator.js"></script>
+</body>
+</html>
